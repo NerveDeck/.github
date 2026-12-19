@@ -11,7 +11,7 @@ Overlay and deck control for your PC.
 | [nervedeck-plugins](https://github.com/NerveDeck/nervedeck-plugins) | NerveDeck's own plugins |
 | [nervedeck-themes](https://github.com/NerveDeck/nervedeck-themes) | Themes for the overlay and the phone deck |
 | [nervedeck-registry](https://github.com/NerveDeck/nervedeck-registry) | The plugin and theme registries |
-| [nervedeck-website](https://github.com/NerveDeck/nervedeck-website) | The website |
+| [nervedeck.github.io](https://github.com/NerveDeck/nervedeck.github.io) | The website, at https://nervedeck.github.io |
 
 Companions run inside another app, for the plugin that needs them:
 [Ableton Live](https://github.com/NerveDeck/nervedeck-ableton-companion) ·
