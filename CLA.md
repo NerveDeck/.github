@@ -1,9 +1,6 @@
 # NerveDeck Contributor License Agreement
 
-<!-- TODO before the CLA bot goes live: replace [LICENSOR] with the named holder (a person's legal name or a
-legal entity). A GitHub organization is not a legal person and can't hold rights on its own. -->
-
-Thank you for contributing to NerveDeck. This agreement is between you ("You") and [LICENSOR] ("the
+Thank you for contributing to NerveDeck. This agreement is between you ("You") and NerveDeck (https://github.com/NerveDeck) ("the
 Maintainer"). It is based on the Apache Individual CLA, shortened. You keep the copyright in your
 contributions. This agreement lets the Maintainer use them.
 

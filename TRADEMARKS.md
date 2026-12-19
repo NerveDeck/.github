@@ -1,8 +1,6 @@
 # Trademarks
 
-<!-- TODO: replace [LICENSOR] with the named holder, the same one as in CLA.md. -->
-
-"NerveDeck" and the NerveDeck logo are marks of [LICENSOR]. The licenses for the code (GNU AGPL 3.0) and
+"NerveDeck" and the NerveDeck logo are marks of NerveDeck (https://github.com/NerveDeck). The licenses for the code (GNU AGPL 3.0) and
 for the themes (CC0) do not grant any right to use them.
 
 - You may share unmodified copies of NerveDeck under its own name, as the license allows.
